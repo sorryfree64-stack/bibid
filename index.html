@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تولدت مبارک مادربزرگ عزیز</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;700&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Vazirmatn', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow-x: hidden;
+            position: relative;
+        }
+        
+        .container {
+            text-align: center;
+            padding: 40px;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 30px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            max-width: 800px;
+            margin: 20px;
+            position: relative;
+            z-index: 10;
+            animation: fadeIn 1s ease-in;
+        }
+        
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        h1 {
+            font-size: 3.5em;
+            color: #764ba2;
+            margin-bottom: 20px;
+            font-weight: 700;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+            animation: bounce 2s infinite;
+        }
+        
+        @keyframes bounce {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+        
+        .message {
+            font-size: 1.4em;
+            color: #555;
+            margin: 30px 0;
+            line-height: 2;
+        }
+        
+        .heart {
+            font-size: 3em;
+            color: #ff6b6b;
+            animation: heartbeat 1.5s infinite;
+            display: inline-block;
+            margin: 20px 0;
+        }
+        
+        @keyframes heartbeat {
+            0%, 100% {
+                transform: scale(1);
+            }
+            25% {
+                transform: scale(1.2);
+            }
+            50% {
+                transform: scale(1);
+            }
+        }
+        
+        .cake {
+            font-size: 5em;
+            margin: 30px 0;
+            animation: rotate 3s ease-in-out infinite;
+            display: inline-block;
+        }
+        
+        @keyframes rotate {
+            0%, 100% {
+                transform: rotate(0deg);
+            }
+            25% {
+                transform: rotate(-5deg);
+            }
+            75% {
+                transform: rotate(5deg);
+            }
+        }
+        
+        .balloon {
+            position: absolute;
+            font-size: 3em;
+            animation: float 4s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0) rotate(0deg);
+            }
+            50% {
+                transform: translateY(-30px) rotate(10deg);
+            }
+        }
+        
+        .balloon1 { top: 10%; left: 10%; animation-delay: 0s; }
+        .balloon2 { top: 20%; right: 15%; animation-delay: 1s; }
+        .balloon3 { bottom: 15%; left: 5%; animation-delay: 2s; }
+        .balloon4 { bottom: 25%; right: 10%; animation-delay: 1.5s; }
+        
+        .wishes {
+            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+            padding: 30px;
+            border-radius: 20px;
+            margin-top: 30px;
+            font-size: 1.2em;
+            color: #333;
+            line-height: 1.8;
+        }
+        
+        .stars {
+            font-size: 2em;
+            margin: 20px 0;
+        }
+        
+        .star {
+            display: inline-block;
+            animation: twinkle 1.5s infinite;
+            margin: 0 5px;
+        }
+        
+        .star:nth-child(2) { animation-delay: 0.3s; }
+        .star:nth-child(3) { animation-delay: 0.6s; }
+        .star:nth-child(4) { animation-delay: 0.9s; }
+        .star:nth-child(5) { animation-delay: 1.2s; }
+        
+        @keyframes twinkle {
+            0%, 100% {
+                opacity: 1;
+                transform: scale(1);
+            }
+            50% {
+                opacity: 0.5;
+                transform: scale(0.8);
+            }
+        }
+        
+        .confetti {
+            position: fixed;
+            width: 10px;
+            height: 10px;
+            background: #f0f;
+            position: absolute;
+            animation: confetti-fall 3s linear infinite;
+        }
+        
+        @keyframes confetti-fall {
+            to {
+                transform: translateY(100vh) rotate(360deg);
+            }
+        }
+        
+        .photo-gallery {
+            margin-top: 40px;
+            padding: 30px;
+            background: linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%);
+            border-radius: 20px;
+        }
+        
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .photo-frame {
+            background: white;
+            padding: 15px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease;
+        }
+        
+        .photo-frame:hover {
+            transform: scale(1.05) rotate(2deg);
+        }
+        
+        .photo-frame img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 10px;
+            border: 3px solid #764ba2;
+        }
+        
+        .photo-caption {
+            margin-top: 10px;
+            color: #764ba2;
+            font-size: 0.9em;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <div class="balloon balloon1">🎈</div>
+    <div class="balloon balloon2">🎈</div>
+    <div class="balloon balloon3">🎈</div>
+    <div class="balloon balloon4">🎈</div>
+    
+    <div class="container">
+        <h1>🎉 تولدت مبارک بی‌بی جان عزیزم 🎉</h1>
+        
+        <div class="cake">🎂</div>
+        
+        <div class="message">
+            <p>به بهترین مادربزرگ دنیا</p>
+            <p>با آرزوی سالی پر از شادی، سلامتی و عمر طولانی</p>
+        </div>
+        
+        <div class="heart">❤️</div>
+        
+        <div class="stars">
+            <span class="star">⭐</span>
+            <span class="star">⭐</span>
+            <span class="star">⭐</span>
+            <span class="star">⭐</span>
+            <span class="star">⭐</span>
+        </div>
+        
+        <div class="wishes">
+            <p><strong>بی‌بی جان،</strong></p>
+            <p>امیدوارم این سال برایت سال پر از خوشی، سلامتی و برکت باشد</p>
+            <p>تو نور زندگی ما هستی</p>
+            <p>خیلی دوستت داریم 💕</p>
+        </div>
+        
+        <div class="photo-gallery">
+            <h2 style="color: #764ba2; margin-bottom: 25px; font-size: 2em;">📸  زیبای من 📸</h2>
+            <div class="gallery-grid">
+                <div class="photo-frame">
+                <a href="https://postimg.cc/5jrSzsmP" target="_blank"><img src="https://i.postimg.cc/5jrSzsmP/bibi.jpg" alt="bibi"></a>
+          
+                </div>
+                <div class="photo-frame">
+                    <a href="https://postimg.cc/BtzBFmCp" target="_blank"><img src="https://i.postimg.cc/BtzBFmCp/biibi.jpg" alt="biibi"></a>
+                    
+                </div>
+                <div class="photo-frame">
+                 <a href="https://postimg.cc/1fNcrDWD" target="_blank"><img src="https://i.postimg.cc/1fNcrDWD/ibib.jpg" alt="ibib"></a>
+                  
+                </div>
+                <div class="photo-frame">
+                 <a href="https://postimg.cc/JtF5XpQ3" target="_blank"><img src="https://i.postimg.cc/JtF5XpQ3/ibibib.jpg" alt="ibibib">
+                  
+                </div>
+            </div>
+        </div>
+        
+        <div style="margin-top: 30px; font-size: 2em;">
+            🎁 🎊 🎉 🎈 💝
+        </div>
+    </div>
+    
+    <script>
+        // Create confetti
+        function createConfetti() {
+            const colors = ['#ff6b6b', '#4ecdc4', '#45b7d1', '#f9ca24', '#ff9ff3'];
+            for (let i = 0; i < 50; i++) {
+                const confetti = document.createElement('div');
+                confetti.className = 'confetti';
+                confetti.style.left = Math.random() * 100 + '%';
+                confetti.style.background = colors[Math.floor(Math.random() * colors.length)];
+                confetti.style.animationDelay = Math.random() * 3 + 's';
+                confetti.style.animationDuration = (Math.random() * 3 + 2) + 's';
+                document.body.appendChild(confetti);
+            }
+        }
+        
+        createConfetti();
+    </script>
+</body>
+</html>
